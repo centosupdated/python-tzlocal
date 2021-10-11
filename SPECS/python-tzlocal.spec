@@ -2,8 +2,8 @@
 %global sum A Python module that tries to figure out what your local timezone is
 
 Name:           python-tzlocal
-Version:        2.0.0
-Release:        4%{?dist}
+Version:        2.1
+Release:        2%{?dist}
 Summary:        %{sum}
 
 License:        MIT
@@ -20,9 +20,9 @@ BuildRequires:  python3-setuptools
 
 
 %description
-This Python module returns a tzinfo object with the local timezone information. 
-It requires pytz, and returns pytz tzinfo objects.  This module attempts to fix 
-a glaring hole in pytz, that there is no way to get the local timezone 
+This Python module returns a tzinfo object with the local timezone information.
+It requires pytz, and returns pytz tzinfo objects.  This module attempts to fix
+a glaring hole in pytz, that there is no way to get the local timezone
 information, unless you know the zoneinfo name.
 
 
@@ -33,9 +33,9 @@ Requires:       python3-pytz
 %{?python_provide:%python_provide python3-%{srcname}}
 
 %description -n python3-%{srcname}
-This Python module returns a tzinfo object with the local timezone information. 
-It requires pytz, and returns pytz tzinfo objects.  This module attempts to fix 
-a glaring hole in pytz, that there is no way to get the local timezone 
+This Python module returns a tzinfo object with the local timezone information.
+It requires pytz, and returns pytz tzinfo objects.  This module attempts to fix
+a glaring hole in pytz, that there is no way to get the local timezone
 information, unless you know the zoneinfo name.
 
 
@@ -67,6 +67,16 @@ rm -rf %{buildroot}%{python3_sitelib}/%{srcname}/test_data
 
 
 %changelog
+* Tue Jul 27 2021 Fedora Release Engineering <releng@fedoraproject.org> - 2.1-2
+- Second attempt - Rebuilt for
+  https://fedoraproject.org/wiki/Fedora_35_Mass_Rebuild
+
+* Wed Jun 30 2021 Joel Capitao <jcapitao@redhat.com> - 2.1-1
+- Update to 2.1
+
+* Thu Jun 03 2021 Python Maint <python-maint@redhat.com> - 2.0.0-5
+- Rebuilt for Python 3.10
+
 * Wed Jan 27 2021 Fedora Release Engineering <releng@fedoraproject.org> - 2.0.0-4
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_34_Mass_Rebuild
 
